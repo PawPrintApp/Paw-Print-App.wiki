@@ -3,6 +3,6 @@ Welcome to the Paw-Print-App wiki!
 
 * Heuristic Evaluation Form:
 
-* Prototype Link:
 [Prototype Link](https://projects.invisionapp.com/share/2WDVDWLD3#/screens/257479662)
+
 * Week 1 team milestone video (ISYS 220): 
